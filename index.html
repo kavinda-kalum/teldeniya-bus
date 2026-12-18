@@ -122,6 +122,26 @@
   .tag{flex-shrink:0;background:var(--red);color:var(--ink);font-size:11px;font-weight:600;line-height:16px;padding:3px 8px;border-radius:10px}
   .empty{padding:18px 0 6px;font-size:14px;color:var(--soft)}
 
+  /* Live clock (header) */
+  .head-right{display:flex;align-items:center;gap:12px}
+  .clock{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;padding:4px 14px;border-radius:16px;border:1px solid #ffe5e95c;
+    background:linear-gradient(rgba(255,249,248,.085),rgba(255,249,248,.085)),rgba(51,14,28,.64);backdrop-filter:blur(8px)}
+  .clock strong{font-family:var(--mono);font-weight:500;font-size:20px;letter-spacing:-.5px;color:var(--ink)}
+  .clock small{font-size:11px;color:var(--soft);white-space:nowrap}
+
+  /* Departure-board rows */
+  .when time{font-size:20px;letter-spacing:-.5px}
+  .route b{font-size:16px}
+  .route small .from{color:var(--soft)}
+  .route small .sep{color:var(--soft);opacity:.6;margin:0 5px}
+  .status{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;line-height:16px;
+    padding:4px 10px;border-radius:12px;white-space:nowrap}
+  .status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+  .status.soon{background:#ffc47f26;color:var(--semi)}
+  .status.gone{background:#ffffff12;color:#f1d8dc99}
+  .row.past{opacity:.55}
+  .row.past .when time{text-decoration:line-through;text-decoration-thickness:1px}
+
   /* Footer */
   .note{border-top:1px solid #ffe5e92b;padding-top:7px;display:flex;flex-direction:column;gap:7px;font-size:13px;line-height:20px;color:var(--soft)}
 
@@ -160,6 +180,10 @@
     .when{gap:7px}.when time{font-size:14px}
     .route b{font-size:13px;line-height:18px}
     .route small{font-size:11px;line-height:14px}
+    .when time{font-size:17px}
+    .route b{font-size:14px}
+    .clock{display:none}
+    .status{font-size:11px;padding:3px 8px}
     .picker{padding:10px;border-radius:16px;gap:8px}
     .picker label{width:100%;font-size:13px}
     .picker output{width:100%;margin-left:0;font-size:12px}
@@ -171,11 +195,14 @@
 <div class="page">
   <header class="site-header">
     <a class="wordmark" href="./"><span class="bus-mark"><img src="assets/bus-icon.png" alt=""></span>Teldeniya</a>
+    <div class="head-right">
+    <div class="clock" aria-live="off"><strong id="clock-time">--:--</strong><small id="clock-date"></small></div>
     <nav class="langs" aria-label="Language">
       <button type="button" data-lang="en">English</button>
       <button type="button" data-lang="si">සිංහල</button>
       <button type="button" data-lang="ta">தமிழ்</button>
     </nav>
+    </div>
   </header>
 
   <main>
