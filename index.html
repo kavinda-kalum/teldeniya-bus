@@ -14,7 +14,7 @@
   :root{
     --bg:#1a0b11; --ink:#fff9f8; --soft:#f1d8dc; --eyebrow:#ffc0c7;
     --wine:#4a1120; --red:#bd182c; --count:#a61e32;
-    --lux:#d2abff; --semi:#ffc47f; --norm:#a4c9ff; --ctb:#ff9da4;
+    --lux:#d2abff; --semi:#ffc47f; --norm:#a4c9ff; --ctb:#ff9da4; --priv:#8fe3b5;
     --line:#ffe5e924;
     --sans:"Inter",system-ui,sans-serif;
     --mono:"IBM Plex Mono",ui-monospace,monospace;
@@ -83,8 +83,8 @@
   .dot.ring{background:transparent;border:1.5px solid currentColor}
   .timekey .dot{width:9px;height:9px;color:var(--ink)}
   .chip .dot{width:6px;height:6px}
-  .plain{color:var(--ink)} .lux{color:var(--lux)} .semi{color:var(--semi)} .norm{color:var(--norm)} .ctb{color:var(--ctb)}
-  .chip.lux{background:#d2abff1a}.chip.semi{background:#ffc47f1a}.chip.norm{background:#a4c9ff1a}.chip.ctb{background:#ff9da41a}
+  .plain{color:var(--ink)} .lux{color:var(--lux)} .semi{color:var(--semi)} .norm{color:var(--norm)} .ctb{color:var(--ctb)} .priv{color:var(--priv)}
+  .chip.lux{background:#d2abff1a}.chip.semi{background:#ffc47f1a}.chip.norm{background:#a4c9ff1a}.chip.ctb{background:#ff9da41a}.chip.priv{background:#8fe3b51a}
 
   /* Boards */
   .boards{display:flex;gap:16px;align-items:flex-start}
@@ -235,6 +235,7 @@
           <span class="chip semi"><i class="dot"></i><span data-i="semi"></span></span>
           <span class="chip norm"><i class="dot"></i><span data-i="norm"></span></span>
           <span class="chip ctb"><i class="dot"></i><span data-i="ctb"></span></span>
+          <span class="chip priv"><i class="dot"></i><span data-i="priv"></span></span>
         </div>
       </div>
       <div class="picker" role="group" aria-labelledby="pick-label">
@@ -264,7 +265,7 @@ const STR = {
   en:{eyebrow:"BUS ARRIVALS",title:"Teldeniya Bus Stop",sub:n=>`${n} timetable entries · Sri Lanka time (UTC+05:30)`,
       from:x=>`from ${x}`,departed:"Departed",dueNow:"Due now",inMin:n=>`In ${n} min`,locale:"en-GB",
       kandy:"Kandy",mahi:"Mahiyangana",services:"services",full:"Full timetable",published:"Published time",estimated:"Estimated time",
-      lux:"Luxury",semi:"Semi",norm:"Normal",ctb:"CTB",toKandy:"Towards Kandy",toMahi:"Towards Mahiyangana",
+      lux:"Luxury",semi:"Semi",norm:"Normal",ctb:"CTB",priv:"Private",toKandy:"Towards Kandy",toMahi:"Towards Mahiyangana",
       source:"Timetable from the supplied reference. Not live tracking.",newNote:"Includes 11 services marked as newly added in the reference.",
       docTitle:"Teldeniya Bus Stop · Timetable",
       pickLabel:"Buses from",now:"Now",all:"All day",next:"Next",
@@ -273,7 +274,7 @@ const STR = {
   si:{eyebrow:"බස් පැමිණීම්",title:"තෙල්දෙණිය බස් නැවතුම",sub:n=>`බස් වාර ${n}ක් · ශ්‍රී ලංකා වේලාව (UTC+05:30)`,
       from:x=>`${x} සිට`,departed:"පිටත් විය",dueNow:"දැන් පිටත් වේ",inMin:n=>`මිනිත්තු ${n}කින්`,locale:"si-LK",
       kandy:"මහනුවර",mahi:"මහියංගණය",services:"වාර",full:"සම්පූර්ණ කාලසටහන",published:"ප්‍රකාශිත වේලාව",estimated:"ඇස්තමේන්තුගත වේලාව",
-      lux:"සුඛෝපභෝගී",semi:"අර්ධ සුඛෝපභෝගී",norm:"සාමාන්‍ය",ctb:"ලංගම",toKandy:"මහනුවර දෙසට",toMahi:"මහියංගණය දෙසට",
+      lux:"සුඛෝපභෝගී",semi:"අර්ධ සුඛෝපභෝගී",norm:"සාමාන්‍ය",ctb:"ලංගම",priv:"පුද්ගලික",toKandy:"මහනුවර දෙසට",toMahi:"මහියංගණය දෙසට",
       source:"ලබා දුන් කාලසටහන මත පදනම් වේ. සජීවී තොරතුරු නොවේ.",newNote:"ලබා දුන් කාලසටහනේ අලුතින් එක් කළ බස් වාර 11ක් ඇතුළත් වේ.",
       docTitle:"තෙල්දෙණිය බස් නැවතුම · කාලසටහන",
       pickLabel:"මෙම වේලාවේ සිට බස්",now:"දැන්",all:"මුළු දිනය",next:"ඊළඟ",
@@ -282,7 +283,7 @@ const STR = {
   ta:{eyebrow:"பேருந்து வருகைகள்",title:"தெல்தெனிய பேருந்து நிறுத்தம்",sub:n=>`${n} சேவைகள் · இலங்கை நேரம் (UTC+05:30)`,
       from:x=>`${x} இலிருந்து`,departed:"புறப்பட்டது",dueNow:"இப்போது புறப்படும்",inMin:n=>`${n} நிமிடத்தில்`,locale:"ta-LK",
       kandy:"கண்டி",mahi:"மஹியங்கனை",services:"சேவைகள்",full:"முழு நேர அட்டவணை",published:"வெளியிடப்பட்ட நேரம்",estimated:"மதிப்பிடப்பட்ட நேரம்",
-      lux:"சொகுசு",semi:"அரைச் சொகுசு",norm:"சாதாரணம்",ctb:"இ.போ.ச.",toKandy:"கண்டி நோக்கி",toMahi:"மஹியங்கனை நோக்கி",
+      lux:"சொகுசு",semi:"அரைச் சொகுசு",norm:"சாதாரணம்",ctb:"இ.போ.ச.",priv:"தனியார்",toKandy:"கண்டி நோக்கி",toMahi:"மஹியங்கனை நோக்கி",
       source:"வழங்கப்பட்ட அட்டவணையை அடிப்படையாகக் கொண்டது. நேரலைத் தகவல் அல்ல.",newNote:"வழங்கப்பட்ட அட்டவணையில் புதிதாகச் சேர்க்கப்பட்ட 11 சேவைகள் இதில் அடங்கும்.",
       docTitle:"தெல்தெனிய பேருந்து நிறுத்தம் · நேர அட்டவணை",
       pickLabel:"இந்த நேரம் முதல் பேருந்துகள்",now:"இப்போது",all:"முழு நாள்",next:"அடுத்தது",

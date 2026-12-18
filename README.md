@@ -16,7 +16,7 @@ Built from my own Figma design as a static site (HTML, CSS and JavaScript). It n
   - **Now** uses the current Sri Lanka time (UTC+05:30) and updates on its own.
   - **All day** shows the full timetable.
   - The first bus in each direction is marked **Next**.
-- **Service classes.** Each class has its own colour: Luxury, Semi, Normal and CTB.
+- **Service classes.** Each class has its own colour: Luxury, Semi, Normal, CTB and Private.
 - **Time markers.** A filled dot means a published time, and a ring means an estimated time.
 - **Responsive layout.** Two columns on desktop and one column on phones.
 
@@ -108,7 +108,7 @@ All services are in `data.js`. Each entry looks like this:
 | `d` | Direction | `"kandy"` or `"mahi"` |
 | `t` | Time (24-hour) | `"HH:MM"`, e.g. `"07:05"` |
 | `p` | Time type | `true` = published (filled dot), `false` = estimated (ring) |
-| `c` | Service class | `"lux"`, `"semi"`, `"norm"`, `"ctb"` |
+| `c` | Service class | `"lux"`, `"semi"`, `"norm"`, `"ctb"`, `"priv"` |
 | `r` | Route name | One per language: `en`, `si`, `ta` |
 
 - Keep entries in time order within each direction.
