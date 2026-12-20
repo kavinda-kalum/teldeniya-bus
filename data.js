@@ -1,7 +1,7 @@
 window.TIMETABLE = [
 {"d": "kandy", "t": "03:20", "p": false, "c": "lux", "r": {"en": "Meegahakivula → Colombo", "si": "මීගහකිවුල → කොළඹ", "ta": "மீகஹகிவுல → கொழும்பு"}},
 {"d": "kandy", "t": "03:30", "p": true, "c": "ctb", "r": {"en": "Rangala → Colombo", "si": "රංගල → කොළඹ", "ta": "ரங்கல → கொழும்பு"}},
-{"d": "kandy", "t": "03:50", "p": true, "c": "priv", "r": {"en": "Teldeniya → Colombo", "si": "තෙල්දෙණිය → කොළඹ", "ta": "தெல்தெனிய → கொழும்பு"}},
+{"d": "kandy", "t": "03:50", "p": true, "c": "norm", "r": {"en": "Teldeniya → Colombo", "si": "තෙල්දෙණිය → කොළඹ", "ta": "தெல்தெனிய → கொழும்பு"}},
 {"d": "kandy", "t": "04:40", "p": false, "c": "semi", "r": {"en": "Mahiyangana → Colombo", "si": "මහියංගණය → කොළඹ", "ta": "மஹியங்கனை → கொழும்பு"}},
 {"d": "kandy", "t": "05:00", "p": false, "c": "norm", "r": {"en": "Ampara → Kandy", "si": "අම්පාර → මහනුවර", "ta": "அம்பாறை → கண்டி"}},
 {"d": "kandy", "t": "05:30", "p": true, "c": "ctb", "r": {"en": "Teldeniya → Trincomalee", "si": "තෙල්දෙණිය → ත්‍රිකුණාමලය", "ta": "தெல்தெனிய → திருகோணமலை"}},
